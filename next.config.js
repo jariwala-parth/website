@@ -22,7 +22,6 @@ const nextConfig = {
   generateEtags: true,
   // Enable supported experimental features
   experimental: {
-    optimizeCss: true,
     scrollRestoration: false
   },
   // Add security headers and CDN caching directives
